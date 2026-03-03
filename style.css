@@ -13,11 +13,11 @@
 .jogo {
     width: 100%;            /* Ocupa toda largura */
     height: 400px;          /* Altura fixa */
-    border-bottom: 50px solid green; /* Cria o chão */
+    border-bottom: 50px solid rgb(182, 40, 175); /* Cria o chão */
     margin: 0 auto;         /* Centraliza */
     position: relative;     /* IMPORTANTE: elementos com position:absolute ficam DENTRO */
     overflow: hidden;       /* Esconde o que sai da tela */
-    background: linear-gradient(#87CEEB, #E0F6FF); /* Céu azul */
+    background: linear-gradient(#c49ddb, #5fb9dd); /* Céu azul */
 }
 
 /* ================================================== */
@@ -26,7 +26,7 @@
 .cano {
     position: absolute;     /* Pode ser posicionado livremente */
     bottom: 0;              /* Colado no chão */
-    width: 60px;            /* Largura do cano */
+    width: 120px;            /* Largura do cano */
 
     /* ANIMAÇÃO: nome | duração | repetição | velocidade */
     animation: mexerCano 1.5s infinite linear;
@@ -86,14 +86,14 @@
     border-radius: 10px;    /* Borda arredondada */
     border: none;           /* Sem borda */
     font-size: 20px;        /* Tamanho da letra */
-    background-color: #ff0000; /* Vermelho */
+    background-color: #ca7cdd; /* Vermelho */
     color: white;           /* Letra branca */
     cursor: pointer;        /* Mãozinha ao passar o mouse */
     font-weight: bold;      /* Negrito */
 }
 
 .reiniciar:hover {
-    background-color: #cc0000; /* Vermelho mais escuro ao passar mouse */
+    background-color: #d46dee; /* Vermelho mais escuro ao passar mouse */
 }
 
 /* ================================================== */

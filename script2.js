@@ -88,8 +88,8 @@ let loopDoJogo = setInterval(function(){
         mario.style.bottom = posicaoMario + 'px';
 
        // TROCA A IMAGEM DO MARIO PARA GAME OVER
-        mario.src = './img/game-over.png';
-        mario.style.width = '70px';
+        mario.src = './img/brava.png';
+        mario.style.width = '200px';
 
         //MOSTRAR A TELA DE GAME OVER
         telaFim.style.visibility = 'visible';
@@ -105,7 +105,7 @@ function reiniciarJogo(){
     //ESCONDER A TELA DE GAME OVER
     telaFim.style.visibility = 'hidden';
     //RESTAURA O CANO
-    cano.style.animation = 'mexerCano 1.5s infinite linear';
+    cano.style.animation = 'mexerCano 2.5s infinite linear';
     cano.style.left = '';
     //RESTAURA O MARIO 
     mario.src = './img/monica.gif';
@@ -129,8 +129,8 @@ function reiniciarJogo(){
             cano.style.left = posicaoCano + 'px';            
             mario.style.animation = 'none';
             mario.style.bottom = posicaoMario + 'px';
-            mario.src = './img/game-over.png'
-            mario.style.width = '70px';
+            mario.src = './img/brava.png'
+            mario.style.width = '200px';
             telaFim.style.visibility = 'visible';
             clearInterval(loopDoJogo);
         }
